@@ -3038,6 +3038,31 @@ header.scrolled {
     margin-right: 0.4rem;
 }
 
+/* Stav „V přípravě“ – oranžový štítek */
+.live-status-prep {
+    background: rgba(245, 158, 11, 0.12);
+    border-color: rgba(245, 158, 11, 0.4);
+    color: #d97706;
+}
+
+.live-status-prep::before {
+    background: #f59e0b;
+    animation-name: livePulsePrep;
+}
+
+@keyframes livePulsePrep {
+    0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.6); }
+    100% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+}
+
+.live-card .live-status-prep {
+    color: #fbbf24;
+}
+
+.live-stages li.now.prep::before {
+    border-color: #f59e0b;
+}
+
 /* Pruh „Právě pracujeme na…“ na úvodní stránce */
 .live-strip {
     display: flex;
@@ -3058,7 +3083,7 @@ header.scrolled {
 }
 
 .live-strip:hover {
-    transform: translateY(-2px);
+    border-color: rgba(0, 86, 210, 0.35);
     box-shadow: 0 16px 34px rgba(0, 86, 210, 0.12);
 }
 
@@ -3173,19 +3198,19 @@ header.scrolled {
     <section>
         <div class="section-header reveal">
             <span class="section-subtitle">Rozpracované zakázky</span>
-            <h2 class="section-title">Právě realizujeme</h2>
+            <h2 class="section-title">Na čem pracujeme</h2>
         </div>
 
         <div class="dark-card-container live-card reveal">
             <div>
-                <span class="live-status">Probíhá</span>
-                <span class="case-tag">Realizace · Praha 4 – Budějovická</span>
-                <h2 class="card-title">Kompletní rekonstrukce bytu</h2>
+                <span class="live-status live-status-prep">V přípravě</span>
+                <span class="case-tag">Rekonstrukce · Praha 4 – Budějovická</span>
+                <h2 class="card-title">Kompletní rekonstrukce bytu 3+kk</h2>
                 <p class="card-text">
-                    Celková rekonstrukce bytové jednotky – oba pokoje, kuchyň, chodba, koupelna i WC. Zajišťujeme kompletní stavební práce a koordinaci všech řemesel až po předání hotového bytu.
+                    Připravujeme celkovou rekonstrukci bytové jednotky – pokoje, kuchyň, chodba, koupelna i WC. Právě zpracováváme rozsah prací a nabídku, realizaci zajistíme včetně koordinace všech řemesel až po předání hotového bytu.
                 </p>
                 <ul class="live-chips">
-                    <li>2 pokoje</li>
+                    <li>Pokoje</li>
                     <li>Kuchyň</li>
                     <li>Chodba</li>
                     <li>Koupelna</li>
@@ -3195,11 +3220,11 @@ header.scrolled {
             <div>
                 <h3>Stav prací</h3>
                 <ol class="live-stages">
-                    <li class="done">Příprava a nabídka<small>Prohlídka bytu, rozsah prací, rozpočet</small></li>
-                    <li class="now">Realizace<small>Právě probíhá</small></li>
+                    <li class="now prep">Příprava a nabídka<small>Právě probíhá – rozsah prací a rozpočet</small></li>
+                    <li>Realizace<small>Stavební práce a koordinace řemesel</small></li>
                     <li>Předání hotového bytu<small>Úklid a předání klientovi</small></li>
                 </ol>
-                <p class="live-note"><i class="fa-solid fa-camera"></i>Fotky z průběhu sem budeme průběžně přidávat.</p>
+                <p class="live-note"><i class="fa-solid fa-camera"></i>Po zahájení prací sem budeme přidávat fotky z průběhu.</p>
             </div>
         </div>
     </section>
