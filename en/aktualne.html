@@ -3038,6 +3038,31 @@ header.scrolled {
     margin-right: 0.4rem;
 }
 
+/* Stav „V přípravě“ – oranžový štítek */
+.live-status-prep {
+    background: rgba(245, 158, 11, 0.12);
+    border-color: rgba(245, 158, 11, 0.4);
+    color: #d97706;
+}
+
+.live-status-prep::before {
+    background: #f59e0b;
+    animation-name: livePulsePrep;
+}
+
+@keyframes livePulsePrep {
+    0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.6); }
+    100% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+}
+
+.live-card .live-status-prep {
+    color: #fbbf24;
+}
+
+.live-stages li.now.prep::before {
+    border-color: #f59e0b;
+}
+
 /* Pruh „Právě pracujeme na…“ na úvodní stránce */
 .live-strip {
     display: flex;
@@ -3058,7 +3083,7 @@ header.scrolled {
 }
 
 .live-strip:hover {
-    transform: translateY(-2px);
+    border-color: rgba(0, 86, 210, 0.35);
     box-shadow: 0 16px 34px rgba(0, 86, 210, 0.12);
 }
 
@@ -3173,19 +3198,19 @@ header.scrolled {
     <section>
         <div class="section-header reveal">
             <span class="section-subtitle">Ongoing projects</span>
-            <h2 class="section-title">Currently under way</h2>
+            <h2 class="section-title">What we are working on</h2>
         </div>
 
         <div class="dark-card-container live-card reveal">
             <div>
-                <span class="live-status">In progress</span>
-                <span class="case-tag">Construction · Prague 4 – Budějovická</span>
-                <h2 class="card-title">Complete apartment renovation</h2>
+                <span class="live-status live-status-prep">In preparation</span>
+                <span class="case-tag">Renovation · Prague 4 – Budějovická</span>
+                <h2 class="card-title">Complete renovation of a 3+kk apartment</h2>
                 <p class="card-text">
-                    A complete renovation of the apartment – both rooms, the kitchen, hallway, bathroom and WC. We handle all the construction work and coordinate every trade through to handing over the finished apartment.
+                    We are preparing a complete renovation of the apartment – rooms, kitchen, hallway, bathroom and WC. We are currently working out the scope and the quote; we will then carry out the work, including coordinating all trades, through to handing over the finished apartment.
                 </p>
                 <ul class="live-chips">
-                    <li>2 rooms</li>
+                    <li>Rooms</li>
                     <li>Kitchen</li>
                     <li>Hallway</li>
                     <li>Bathroom</li>
@@ -3195,11 +3220,11 @@ header.scrolled {
             <div>
                 <h3>Progress</h3>
                 <ol class="live-stages">
-                    <li class="done">Planning and quote<small>Apartment inspection, scope of work, budget</small></li>
-                    <li class="now">Construction<small>Under way now</small></li>
+                    <li class="now prep">Planning and quote<small>Under way now – scope of work and budget</small></li>
+                    <li>Construction<small>Construction work and coordination of trades</small></li>
                     <li>Handover of the finished apartment<small>Clean-up and handover to the client</small></li>
                 </ol>
-                <p class="live-note"><i class="fa-solid fa-camera"></i>We will add progress photos here as the work goes on.</p>
+                <p class="live-note"><i class="fa-solid fa-camera"></i>Once work starts, we will add progress photos here.</p>
             </div>
         </div>
     </section>

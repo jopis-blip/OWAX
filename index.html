@@ -3038,6 +3038,31 @@ header.scrolled {
     margin-right: 0.4rem;
 }
 
+/* Stav „V přípravě“ – oranžový štítek */
+.live-status-prep {
+    background: rgba(245, 158, 11, 0.12);
+    border-color: rgba(245, 158, 11, 0.4);
+    color: #d97706;
+}
+
+.live-status-prep::before {
+    background: #f59e0b;
+    animation-name: livePulsePrep;
+}
+
+@keyframes livePulsePrep {
+    0% { box-shadow: 0 0 0 0 rgba(245, 158, 11, 0.6); }
+    100% { box-shadow: 0 0 0 10px rgba(245, 158, 11, 0); }
+}
+
+.live-card .live-status-prep {
+    color: #fbbf24;
+}
+
+.live-stages li.now.prep::before {
+    border-color: #f59e0b;
+}
+
 /* Pruh „Právě pracujeme na…“ na úvodní stránce */
 .live-strip {
     display: flex;
@@ -3058,7 +3083,7 @@ header.scrolled {
 }
 
 .live-strip:hover {
-    transform: translateY(-2px);
+    border-color: rgba(0, 86, 210, 0.35);
     box-shadow: 0 16px 34px rgba(0, 86, 210, 0.12);
 }
 
@@ -3236,9 +3261,9 @@ header.scrolled {
     </section>
 
     <!-- PRÁVĚ PRACUJEME – pruh s odkazem na stránku Aktuálně -->
-    <a href="aktualne" class="live-strip reveal">
-        <span class="live-status">Probíhá</span>
-        <span>Právě pracujeme na: <strong>Kompletní rekonstrukce bytu · Praha 4 – Budějovická</strong></span>
+    <a href="aktualne" class="live-strip">
+        <span class="live-status live-status-prep">V přípravě</span>
+        <span>Připravujeme: <strong>Kompletní rekonstrukce bytu 3+kk · Praha 4 – Budějovická</strong></span>
         <span class="live-more">Aktuálně <i class="fa-solid fa-arrow-right"></i></span>
     </a>
 

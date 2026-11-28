@@ -561,6 +561,17 @@ EN = {
 'Ozvěte se nám včas – rádi vás zařadíme do plánu prací a domluvíme nezávaznou konzultaci.': 'Get in touch early – we will gladly fit you into our schedule and arrange a free consultation.',
 'Právě pracujeme na:': 'Currently working on:',
 'Kompletní rekonstrukce bytu · Praha 4 – Budějovická': 'Complete apartment renovation · Prague 4 – Budějovická',
+'V přípravě': 'In preparation',
+'Na čem pracujeme': 'What we are working on',
+'Rekonstrukce · Praha 4 – Budějovická': 'Renovation · Prague 4 – Budějovická',
+'Kompletní rekonstrukce bytu 3+kk': 'Complete renovation of a 3+kk apartment',
+'Připravujeme celkovou rekonstrukci bytové jednotky – pokoje, kuchyň, chodba, koupelna i WC. Právě zpracováváme rozsah prací a nabídku, realizaci zajistíme včetně koordinace všech řemesel až po předání hotového bytu.': 'We are preparing a complete renovation of the apartment – rooms, kitchen, hallway, bathroom and WC. We are currently working out the scope and the quote; we will then carry out the work, including coordinating all trades, through to handing over the finished apartment.',
+'Pokoje': 'Rooms',
+'Právě probíhá – rozsah prací a rozpočet': 'Under way now – scope of work and budget',
+'Stavební práce a koordinace řemesel': 'Construction work and coordination of trades',
+'Po zahájení prací sem budeme přidávat fotky z průběhu.': 'Once work starts, we will add progress photos here.',
+'Připravujeme:': 'In preparation:',
+'Kompletní rekonstrukce bytu 3+kk · Praha 4 – Budějovická': 'Complete renovation of a 3+kk apartment · Prague 4 – Budějovická',
 }
 
 JS = {
