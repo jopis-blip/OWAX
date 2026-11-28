@@ -2899,6 +2899,188 @@ header.scrolled {
     }
 }
 
+/* Aktuálně – rozpracované zakázky (stav, etapy, rozsah) */
+.live-card {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr;
+    gap: clamp(1.5rem, 4vw, 4rem);
+    align-items: start;
+}
+
+.live-status {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.55rem;
+    padding: 0.4rem 0.9rem;
+    border-radius: 50px;
+    background: rgba(34, 197, 94, 0.12);
+    border: 1px solid rgba(34, 197, 94, 0.35);
+    color: #4ade80;
+    font-size: 0.8rem;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    margin-bottom: 1.1rem;
+}
+
+.live-status::before {
+    content: '';
+    width: 9px;
+    height: 9px;
+    border-radius: 50%;
+    background: #22c55e;
+    animation: livePulse 1.8s ease-out infinite;
+}
+
+@keyframes livePulse {
+    0% { box-shadow: 0 0 0 0 rgba(34, 197, 94, 0.6); }
+    100% { box-shadow: 0 0 0 10px rgba(34, 197, 94, 0); }
+}
+
+.live-chips {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin: 1.2rem 0 0;
+    list-style: none;
+}
+
+.live-chips li {
+    padding: 0.45rem 0.9rem;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    border: 1px solid var(--border-card);
+    color: #e2e8f0;
+    font-weight: 600;
+    font-size: 0.9rem;
+}
+
+.live-stages {
+    list-style: none;
+    position: relative;
+}
+
+.live-stages li {
+    position: relative;
+    padding: 0 0 1.4rem 2.6rem;
+    color: var(--text-muted);
+    font-weight: 600;
+}
+
+.live-stages li:last-child {
+    padding-bottom: 0;
+}
+
+.live-stages li::before {
+    content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 24px;
+    height: 24px;
+    border-radius: 50%;
+    border: 2px solid #475569;
+    background: var(--card-dark);
+    box-sizing: border-box;
+}
+
+.live-stages li::after {
+    content: '';
+    position: absolute;
+    left: 11px;
+    top: 26px;
+    bottom: 2px;
+    width: 2px;
+    background: #334155;
+}
+
+.live-stages li:last-child::after {
+    display: none;
+}
+
+.live-stages li small {
+    display: block;
+    font-weight: 500;
+    font-size: 0.85rem;
+    color: #64748b;
+}
+
+.live-stages li.done {
+    color: #cbd5e1;
+}
+
+.live-stages li.done::before {
+    background: var(--brand-blue);
+    border-color: var(--brand-blue);
+}
+
+.live-stages li.done::after {
+    background: var(--brand-blue);
+}
+
+.live-stages li.now {
+    color: white;
+}
+
+.live-stages li.now::before {
+    border-color: #22c55e;
+    box-shadow: 0 0 0 4px rgba(34, 197, 94, 0.2);
+}
+
+.live-note {
+    margin-top: 1.6rem;
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+.live-note i {
+    color: #60a5fa;
+    margin-right: 0.4rem;
+}
+
+/* Pruh „Právě pracujeme na…“ na úvodní stránce */
+.live-strip {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 0.6rem 1rem;
+    margin: clamp(1.5rem, 3vw, 2.5rem) var(--side) 0;
+    padding: 1rem 1.4rem;
+    border-radius: 16px;
+    background: white;
+    border: 1px solid rgba(15, 23, 42, 0.08);
+    box-shadow: 0 10px 26px rgba(15, 23, 42, 0.06);
+    color: #0f172a;
+    text-decoration: none;
+    font-weight: 600;
+    transition: var(--transition);
+}
+
+.live-strip:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 16px 34px rgba(0, 86, 210, 0.12);
+}
+
+.live-strip .live-status {
+    margin: 0;
+}
+
+.live-strip strong {
+    font-weight: 800;
+}
+
+.live-strip span.live-more {
+    color: var(--brand-blue);
+    font-weight: 700;
+}
+
+@media (max-width: 900px) {
+    .live-card {
+        grid-template-columns: 1fr;
+    }
+}
+
 /* Přepínač jazyka CZ / EN v hlavičce */
 .lang-switch {
     display: inline-flex;
@@ -2968,6 +3150,7 @@ header.scrolled {
                 <div class="top-links" role="navigation" aria-label="Main menu">
                     <a href="sluzby">Services</a>
                     <a href="reference">References</a>
+            <a href="aktualne">Current work</a>
                     <a href="galerie">Gallery</a>
                     <a href="o-nas">About us</a>
                     <a href="kontakt">Contact</a>
@@ -2984,6 +3167,7 @@ header.scrolled {
                 <a href="./" class="nav-link active">Home</a>
                 <a href="sluzby" class="nav-link">Services</a>
                 <a href="reference" class="nav-link">References</a>
+                <a href="aktualne" class="nav-link">Current work</a>
                 <a href="galerie" class="nav-link">Gallery</a>
                 <a href="o-nas" class="nav-link">About us</a>
                 <a href="kontakt" class="nav-link">Contact</a>
@@ -3050,6 +3234,13 @@ header.scrolled {
             </div>
         </div>
     </section>
+
+    <!-- PRÁVĚ PRACUJEME – pruh s odkazem na stránku Aktuálně -->
+    <a href="aktualne" class="live-strip reveal">
+        <span class="live-status">In progress</span>
+        <span>Currently working on: <strong>Complete apartment renovation · Prague 4 – Budějovická</strong></span>
+        <span class="live-more">Current work <i class="fa-solid fa-arrow-right"></i></span>
+    </a>
 
     <!-- MAPA ZAKÁZEK – vlastní mapa ČR, polohy jen přibližné. Mapu přegeneruje _nastroje (viz README nástrojů). -->
     <section>
@@ -3260,6 +3451,7 @@ header.scrolled {
             <a href="./">Home</a>
             <a href="sluzby">Services</a>
             <a href="reference">References</a>
+            <a href="aktualne">Current work</a>
             <a href="galerie">Gallery</a>
             <a href="o-nas">About us</a>
             <a href="kontakt">Contact</a>
