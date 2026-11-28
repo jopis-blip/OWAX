@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
     <url><loc>https://owax.cz/</loc></url>
+    <url><loc>https://owax.cz/aktualne</loc></url>
     <url><loc>https://owax.cz/galerie</loc></url>
     <url><loc>https://owax.cz/kontakt</loc></url>
     <url><loc>https://owax.cz/o-nas</loc></url>
@@ -12,6 +13,7 @@
     <url><loc>https://owax.cz/zakazka-zahrada-skolky</loc></url>
     <url><loc>https://owax.cz/zakazka-zamereni-ricany</loc></url>
     <url><loc>https://owax.cz/en/</loc></url>
+    <url><loc>https://owax.cz/en/aktualne</loc></url>
     <url><loc>https://owax.cz/en/galerie</loc></url>
     <url><loc>https://owax.cz/en/kontakt</loc></url>
     <url><loc>https://owax.cz/en/o-nas</loc></url>
